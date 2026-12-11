@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-082041-ADC0-SharpTailOriginsForA281428Modulo27And385",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $D_b$ be the derivation of $\\mathbb Z[s,c]$ with $D_bs=c^b$, $D_bc=sc^{b-1}$, and $E(f)=f(0,1)$. Put $A_b(n,e)=E(D_b^{2n}c^e)$; this equals $(2n)![x^{2n}]C_b(x)^e$ for the flow $S'=C^b$, $C'=SC^{b-1}$, $S(0)=0$, $C(0)=1$. Let $u(n)=A_5(n,1)$ (OEIS A281428). Then: (i) $u(n+18)\\equiv u(n)\\pmod{27}$ for all $n\\ge2$, but not for all $n\\ge1$ (so origin 2 is exact); (ii) for no $0<P<18$ is there an $N$ with $u(n+P)\\equiv u(n)\\pmod{27}$ for all $n\\ge N$, so 18 is the least eventual period; (iii) $385\\mid u(n)$ for all $n\\ge6$, and $u(5)\\equiv105\\pmod{385}$; (iv) for $(m,t)=(5,3),(7,4),(11,6)$: $m\\mid u(n)$ for all $n\\ge t$ and $m\\nmid u(t-1)$, i.e. the zero tails modulo $5,7,11$ start exactly at $3,4,6$.",
+          "title": "Sharp tail origins for A281428 modulo 27 and 385",
+          "value": "Peter Bala conjectured eventual periodicity and eventual divisibility for these sequences in OEIS A281428 (March 3, 2026). The natural question is the exact index from which the behaviour starts; this sharpens Su's sufficient origin 3 modulo 27.\n\nThe coefficients are written as iterates of an integer derivation and reduced modulo the modulus to a linear operator on a module whose rank is half the modulus, rounded up. Finitely many computed residues are then propagated to all indices by the Cayley–Hamilton lemma (c2). The Chinese remainder theorem combines the moduli 5, 7, 11 into 385, and finite computations give the minimality witnesses and exact origins."
+        },
+        "zh": {
+          "statement": "设 $D_b$ 为 $\\mathbb Z[s,c]$ 上满足 $D_bs=c^b$、$D_bc=sc^{b-1}$ 的导子,$E(f)=f(0,1)$。令 $A_b(n,e)=E(D_b^{2n}c^e)$;它等于流 $S'=C^b$、$C'=SC^{b-1}$、$S(0)=0$、$C(0)=1$ 的解中的 $(2n)![x^{2n}]C_b(x)^e$。令 $u(n)=A_5(n,1)$(OEIS A281428)。则:(i) 对所有 $n\\ge2$ 有 $u(n+18)\\equiv u(n)\\pmod{27}$,但并非对所有 $n\\ge1$ 成立(故起点 2 是精确的);(ii) 对任何 $0<P<18$,都不存在 $N$ 使 $u(n+P)\\equiv u(n)\\pmod{27}$ 对所有 $n\\ge N$ 成立,即 18 是最小的最终周期;(iii) 对所有 $n\\ge6$ 有 $385\\mid u(n)$,且 $u(5)\\equiv105\\pmod{385}$;(iv) 对 $(m,t)=(5,3),(7,4),(11,6)$:当 $n\\ge t$ 时 $m\\mid u(n)$,且 $m\\nmid u(t-1)$,即模 $5,7,11$ 的零尾恰好分别从 $3,4,6$ 开始。",
+          "title": "A281428 模 27 与模 385 的精确尾部起点",
+          "value": "Peter Bala 在 OEIS A281428(2026 年 3 月 3 日)中猜想这些序列最终周期且最终可整除。自然的问题是这些性质究竟从哪一项开始;这改进了 Su 给出的模 27 的充分起点 3。\n\n把系数写成整数导子的迭代,模该模数后化为秩等于模数之半(向上取整)的模上的线性算子;再用 Cayley–Hamilton 引理(c2)把有限多个计算所得的剩余推广到所有指标。中国剩余定理把模 5、7、11 合并为模 385,有限计算给出最小性的见证与精确起点。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 71, 77, 78, 80, 82",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang. The examples are Bala's (OEIS A281428, March 3, 2026); the all-modulus statements behind them are Su (2026), Theorem 4.1.",
+        "revision": "7d750f303133d12dd43cb13ecd102a8082325f3b",
+        "sha256": "65016f668c05dcf55d26f3cab38931b073ee8ab6e2502835b77d4e71d84008c4"
+      },
+      "state": "preparing",
+      "target_digest": "ad339cf13d0a91452f4e7b625319f95a25e7ee6da5ccec40241e8d2b71313bd4"
+    }
+  }
 }
